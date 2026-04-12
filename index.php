@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Register</title>
+    <title>Kebabownia</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container" id="signUp" style="display: none;">
-        <h1 class="form-title">Register</h1>
+        <h1 class="form-title">Rejestracja</h1>
 
         <form method="post" action="register.php">
         <div class="input_group">
@@ -23,19 +23,19 @@
             <input type="password" name="password" id="password" placeholder="Hasło" required>
             <label for="password">Hasło</label>
         </div>
-        <input type="submit" class="btn" value="Sign up" name="signUp">
+        <input type="submit" class="btn" value="Zarejestruj się" name="signUp">
         </form>
         
         <div class="links">
-            <p>Already Have Acconut?</p>
-            <button id="signInButton">Sign In</button>
+            <p>Masz już konto?</p>
+            <button id="signInButton">Zaloguj się</button>
         </div>
     </div>
 
 
 
     <div class="container" id="signIn">
-        <h1 class="form-title">Sign In</h1>
+        <h1 class="form-title">Zaloguj się</h1>
         <form method="post" action="register.php">
         <div class="input_group">
             <input type="email" name="email" id="email" placeholder="Email" required>
@@ -45,11 +45,11 @@
             <input type="password" name="password" id="password" placeholder="Hasło" required>
             <label for="password">Hasło</label>
         </div>
-        <input type="submit" class="btn" value="Sign In" name="signIn">
+        <input type="submit" class="btn" value="Zaloguj się" name="signIn">
         </form>
         <div class="links">
-            <p>Dont't have account yet?</p>
-            <button id="signUpButton">Sign Up</button>
+            <p>Nie masz jeszcze konta?</p>
+            <button id="signUpButton">Zarejestruj się</button>
         </div>
     </div>
     <script src="script.js"></script>

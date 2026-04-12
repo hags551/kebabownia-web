@@ -37,7 +37,7 @@ input{
     width: 100%;
     background-color: transparent;
     border: none;
-    border-bottom: 1px solid #757575;
+    border-bottom: 1px solid #f1b81b;
     padding-left: 1.5rem;
     font-size: 15px;
 }
@@ -64,7 +64,7 @@ input::placeholder{
 }
 
 label{
-    color: #757575;
+    color: #f1b81b;
     position: relative;
     left: 1.2em;
     top: -1.3em;
@@ -86,7 +86,7 @@ input:not(:placeholder-shown) ~ label {
     outline: none;
     border: none;
     width: 100%;
-    background: rgb(125,125,235);
+    background: #f1b81b;
     color: white;
     cursor: pointer;
     transition: 0.9s;
@@ -105,7 +105,7 @@ input:not(:placeholder-shown) ~ label {
 }
 
 button{
-    color: rgb(125,125,235);
+    color: #f1b81b;
     border: none;
     background-color: transparent;
     font-size: 1rem;

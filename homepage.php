@@ -115,7 +115,6 @@ if(isset($_POST['zamow'])){
         <table>
             <ul>
                 <li><a href="">Menu</a></li>
-                <li><a href="">Koszyk</a></li>
                 
                 <li style="float: right;"><a href="logout.php">Wyloguj</a></li>
                 <li style="float: right;"><a href="">Kontakt</a></li>
