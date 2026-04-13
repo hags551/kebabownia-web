@@ -1,0 +1,38 @@
+zad 12
+SELECT kl.imie, kl.nazwisko, m.nazwa_miasta, kr.nazwa_kraju, r.data_start_rezerwacji, r.data_koniec_rezerwacji, h.nazwa 
+FROM klienci AS kl INNER JOIN miasta AS m 
+ON kl.id_miasto = m.id_miasta
+INNER JOIN kraje AS kr
+USING(id_kraju)
+INNER JOIN rezerwacje AS r
+USING(id_klient)
+INNER JOIN hotele AS h
+ON m.id_miasta = h.id_miasto
+WHERE r.id_rezerwacji IS NOT NULL;
+
+zad 11
+SELECT p.id_pokoju, 
+SUM(DATEDIFF(r.data_koniec_rezerwacji, r.data_start_rezerwacji)) AS czas_rezerwacji 
+FROM pokoje AS p 
+INNER JOIN rezerwacje AS r 
+USING(id_pokoju) 
+GROUP BY p.id_pokoju 
+ORDER BY `czas_rezerwacji` DESC 
+LIMIT 1;
+
+zad 10
+SELECT COUNT(kl.id_klient) AS liczba_klientow, kr.nazwa_kraju
+FROM klienci AS kl
+INNER JOIN kraje AS kr
+USING(id_kraju)
+GROUP BY kr.nazwa_kraju
+ORDER BY liczba_klientow DESC;
+
+zad 9
+SELECT k.nazwa_kraju, COUNT(h.id_hotel) AS liczba_hoteli
+FROM kraje AS k
+INNER JOIN hotele AS h
+ON k.id_kraju = h.id_kraj
+GROUP BY k.nazwa_kraju
+ORDER BY liczba_hoteli DESC
+LIMIT 1;
